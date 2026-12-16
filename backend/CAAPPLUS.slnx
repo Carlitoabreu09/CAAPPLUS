@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="CAAPPLUS.API/CAAPPLUS.API.csproj" />
+  <Project Path="CAAPPLUS.Application/CAAPPLUS.Application.csproj" />
+  <Project Path="CAAPPLUS.Domain/CAAPPLUS.Domain.csproj" />
+  <Project Path="CAAPPLUS.Infrastructure/CAAPPLUS.Infrastructure.csproj" />
+  <Project Path="CAAPPLUS.Persistence/CAAPPLUS.Persistence.csproj" />
+</Solution>

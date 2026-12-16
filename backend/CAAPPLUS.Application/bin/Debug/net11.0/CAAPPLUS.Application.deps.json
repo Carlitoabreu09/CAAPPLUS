@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v11.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v11.0": {
+      "CAAPPLUS.Application/1.0.0": {
+        "dependencies": {
+          "CAAPPLUS.Domain": "1.0.0"
+        },
+        "runtime": {
+          "CAAPPLUS.Application.dll": {}
+        }
+      },
+      "CAAPPLUS.Domain/1.0.0": {
+        "runtime": {
+          "CAAPPLUS.Domain.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CAAPPLUS.Application/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CAAPPLUS.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
