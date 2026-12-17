@@ -1,0 +1,16 @@
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\bin\Release\net11.0\CAAPPLUS.Application.deps.json
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\bin\Release\net11.0\CAAPPLUS.Application.dll
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\bin\Release\net11.0\CAAPPLUS.Application.pdb
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\bin\Release\net11.0\CAAPPLUS.Domain.dll
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\bin\Release\net11.0\CAAPPLUS.Domain.pdb
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.Application.csproj.AssemblyReference.cache
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.Application.AssemblyInfoInputs.cache
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.Application.AssemblyInfo.cs
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.Application.csproj.CoreCompileInputs.cache
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.Application.sourcelink.json
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.02C7726A.Up2Date
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.Application.dll
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\refint\CAAPPLUS.Application.dll
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\CAAPPLUS.Application.pdb
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.Application\obj\Release\net11.0\ref\CAAPPLUS.Application.dll

@@ -1,22 +1,26 @@
 function InputField({
   label,
-  type,
+  type = "text",
   value,
-  onChange
+  onChange,
+  placeholder = "",
+  required = false,
 }) {
   return (
     <div className="mb-3">
-      <label className="form-label">
-        {label}
-      </label>
+      {label && (
+        <label className="form-label fw-semibold text-secondary small mb-1">
+          {label}
+        </label>
+      )}
 
       <input
         type={type}
-        className="form-control"
+        className="form-control py-2 px-3 rounded-3 border-secondary-subtle shadow-none"
         value={value}
-        onChange={(e) =>
-          onChange(e.target.value)
-        }
+        placeholder={placeholder}
+        required={required}
+        onChange={(e) => onChange(e.target.value)}
       />
     </div>
   );

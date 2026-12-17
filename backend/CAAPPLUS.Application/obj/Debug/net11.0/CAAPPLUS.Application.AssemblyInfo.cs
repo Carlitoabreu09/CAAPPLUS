@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CAAPPLUS.Application")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+989e080a4d9320ab4e9c4ea610ca5ffdb06c430a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c5812853c9d1e602903a583f16ab23d7ae4cfca")]
 [assembly: System.Reflection.AssemblyProductAttribute("CAAPPLUS.Application")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CAAPPLUS.Application")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

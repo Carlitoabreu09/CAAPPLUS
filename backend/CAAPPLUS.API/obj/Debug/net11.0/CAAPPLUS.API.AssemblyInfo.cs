@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("41aef337-e65f-4738-825e-e6c9f3764b34")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("CAAPPLUS.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+989e080a4d9320ab4e9c4ea610ca5ffdb06c430a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c5812853c9d1e602903a583f16ab23d7ae4cfca")]
 [assembly: System.Reflection.AssemblyProductAttribute("CAAPPLUS.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CAAPPLUS.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
