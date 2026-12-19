@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("CAAPPLUS.API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3c5812853c9d1e602903a583f16ab23d7ae4cfca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9f6c8c791265560b98de44f37e32896c2922899a")]
 [assembly: System.Reflection.AssemblyProductAttribute("CAAPPLUS.API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("CAAPPLUS.API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -4,6 +4,7 @@ C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\publish\appsettings.json
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\publish\CAAPPLUS.API.dll
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\publish\CAAPPLUS.API.runtimeconfig.json
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\publish\CAAPPLUS.API.pdb
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\publish\Microsoft.AspNetCore.Authentication.JwtBearer.dll
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\publish\Microsoft.AspNetCore.OpenApi.dll
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\publish\Microsoft.Bcl.Cryptography.dll
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\publish\Microsoft.Data.SqlClient.dll

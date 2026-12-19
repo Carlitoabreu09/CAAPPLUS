@@ -161,3 +161,10 @@ C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.0\CAAPPLUS.API.pdb
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.0\CAAPPLUS.API.genruntimeconfig.cache
 C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.0\ref\CAAPPLUS.API.dll
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\bin\Release\net11.0\CAAPPLUS.API.staticwebassets.runtime.json
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\bin\Release\net11.0\Microsoft.AspNetCore.Authentication.JwtBearer.dll
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.0\compressed\o9nns3dp12-{0}-29tir9b2hn-29tir9b2hn.gz
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.0\compressed\rnalhvhzuo-{0}-71xh5invqf-71xh5invqf.gz
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.0\compressed\qvggbbqosf-{0}-180dmtdpho-180dmtdpho.gz
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.0\compressed\vwyz4aoyn2-{0}-g3h7a9wx5y-g3h7a9wx5y.gz
+C:\PROGRAMAS\CAPP PLUS\CAAPPLUS\CAAPPLUS\backend\CAAPPLUS.API\obj\Release\net11.0\compressed\ax2xaxnbn5-{0}-kxiuafbe49-kxiuafbe49.gz
